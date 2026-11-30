@@ -1,0 +1,12 @@
+{
+  "name": "adam-property-investment-deck-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Editable real estate investment presentation starter using PptxGenJS",
+  "scripts": {
+    "build-deck": "node examples/property-investment.js"
+  },
+  "dependencies": {
+    "pptxgenjs": "^4.0.1"
+  }
+}
